@@ -1,2 +1,30 @@
-*.msi
+# Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+.venv-*/
+venv/
+
+# Caches de herramientas
+.pytest_cache/
+.ruff_cache/
+.pyrefly/
+
+# Base de datos y datos locales (semana 7)
+data/
 *.db
+
+# Secretos
+.env
+
+# Editor y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archivos que no son del proyecto
+*.msi
+*.docx
