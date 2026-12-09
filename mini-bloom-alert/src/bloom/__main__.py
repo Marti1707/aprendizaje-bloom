@@ -1,11 +1,11 @@
-from bloom.config import SITIOS
+from bloom.config import END_DATE, SITIOS, START_DATE
 from bloom.ingesta import pedir_sst
 from bloom.reglas import calcular_promedio, riesgo
 
 
 def main():
     for nombre, coords in SITIOS.items():
-        temps_raw = pedir_sst(coords["lat"], coords["lon"])
+        temps_raw = pedir_sst(coords["lat"], coords["lon"], START_DATE, END_DATE)
         temps = [t for t in temps_raw if t is not None]
         print(f"--- {nombre} ---")
         if not temps:
