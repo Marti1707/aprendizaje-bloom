@@ -1,7 +1,7 @@
 [project]
 name = "bloom"
 version = "0.1.0"
-description = "Add your description here"
+description = "Consulta la temperatura superficial del mar y calcula el riesgo"
 readme = "README.md"
 authors = [
     { name = "Marti1707", email = "ceahernandezmartina@gmail.com" }
