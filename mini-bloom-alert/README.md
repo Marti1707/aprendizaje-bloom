@@ -1,13 +1,20 @@
-# Semana 6 — mini-BloomAlert: package, tests y tooling
-
-## Mini BloomAlert 
+# Mini BloomAlert 
 Consulta la temperatura superficial del mar (SST) de Monterey y San pedro y calcula si el riesgo es normal o elevado.
 
-### Instalar
-uv sync --group dev 
+## Instalar
 
-### Correr 
+cd mini-bloom-alert
+uv sync
+
+## Correr 
+
 uv run python -m bloom
 
-### Testear 
+## Testear 
+
 uv run pytest
+
+## calidad de codigo
+
+uv run ruff format --check
+uv run ruff check
