@@ -11,5 +11,7 @@ def calcular_promedio(valores):
 
 
 def riesgo(valores):
-    prom = calcular_promedio(valores)
-    return prom > UMBRAL_RIESGO
+    validos = [v for v in valores if v is not None]
+    if not validos:
+        return None
+    return calcular_promedio(validos) > UMBRAL_RIESGO
